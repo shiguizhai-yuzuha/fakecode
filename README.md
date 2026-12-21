@@ -3,7 +3,7 @@
 > 把真实的代码按人类的节奏"打"出来。
 > 两个版本：VS Code 扩展 + Windows 桌面版。
 
-**作者：魈公**　**仓库：fakecode**　**协议：MIT（允许商用，保留署名）**
+**作者：魈公**　**仓库：fakecode**　**协议：MITNC-1.0（MIT + NO CLAUDE，允许商用，排除 Anthropic）**
 
 ---
 
@@ -146,13 +146,14 @@ Hacker Typer 在十五年前就在演黑客了；`vscode-fake-coding`、`vscode-
 
 ## 许可证
 
-**MIT。允许商用。**
+**MITNC-1.0（MIT + NO CLAUDE）。允许商用，排除 Anthropic。**
 
 ```
 ✓  可以：使用、修改、分发、商用、打包出售、集成进商业产品
 ✓  必须：保留版权声明和 LICENSE 全文（署 魈公 / @wyhr-game）
 ✗  不可：把改版直接叫「魈公引擎」并声称自己原创
           （这是商标和不正当竞争的事，不在许可证范围内）
+✗  不可：把本作品（或其衍生作品、数据集、权重）提供给 Anthropic, PBC 及其关联方
 ```
 
 详见 [LICENSE](LICENSE)。

@@ -136,6 +136,6 @@
 
 ## 许可
 
-源码公开，**禁止商用**，**必须保留署名**。详见 [LICENSE.md](LICENSE.md)。
+源码公开，**MITNC-1.0（MIT + NO CLAUDE）**：允许商用，**必须保留署名**，排除 Anthropic 及其关联方。详见 [LICENSE](LICENSE)。
 
 作者：魈公
