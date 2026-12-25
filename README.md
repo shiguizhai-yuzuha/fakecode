@@ -197,3 +197,11 @@ desktop/         Windows 桌面版
 ## 联系
 
 **GitHub：@wyhr-game**　**Issue 优先。**
+
+---
+
+## 赤石科技 · 人工智能计算器（整活）
+
+一个把算术外包给本地千问的计算器：按键和 UI 是常规计算器；按下 `=` 后，算式原样交给本地 Ollama 的 Qwen2.5 小模型，本机不做数学计算（无 `eval` / 无 `Math` / 无优先级解析）。
+
+入口：[ai-calculator/](ai-calculator/)（启动方式、API 用法见子目录 README；模型文件不进仓库）。
